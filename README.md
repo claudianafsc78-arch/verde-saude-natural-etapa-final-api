@@ -35,10 +35,17 @@ API Back-End desenvolvida para o sistema Verde & Saúde Natural, uma plataforma 
 
 ## Links do projeto
 
+
 - **Trello:** https://trello.com/b/Ip4aYZSi
-- **Repositório UI:** https://github.com/claudianafsc78-arch/verde-saude-natural-entrega4-ui
-- **Repositório API:** https://github.com/claudianafsc78-arch/verde-saude-natural-entrega4-api
+- **Repositório UI (GitHub):** https://github.com/claudianafsc78-arch/verde-saude-natural-etapa-final-ui
+- **Repositório API (GitHub):** https://github.com/claudianafsc78-arch/verde-saude-natural-etapa-final-api
+- **Projeto na Vercel:** https://vercel.com/claudiana/verde-e-saude-natural
+- **Site publicado:** https://verde-saude-natural-etapa-final-ui.vercel.app/
+- **API publicada no Render:** https://verde-saude-natural-etapa-final-api.onrender.com
 
 ---
 
 **Verde & Saúde Natural — Back-End (API)**
+
+---
+
